@@ -1,4 +1,5 @@
 import Head from "next/head";
+import { SeoHead } from "@/modules/common/SeoHead";
 import { ThemeProvider } from "@/modules/common/ThemeManager";
 import { Analytics } from "@vercel/analytics/react"
 import { DynamicResumePage } from "@/modules/resume/ResumePage";
@@ -8,12 +9,14 @@ export default function Resume() {
     return (
         <ThemeProvider>
             <Analytics />
+            <SeoHead
+                title="Resume · Obatola (Oba) Seward-Evans, Frontend Engineer"
+                description="Resume of Obatola (Oba) Seward-Evans, a New York-based frontend engineer: experience at Hypha, Cinder, DoorDash, and Shape Security."
+                path="/resume"
+            />
             <Head>
-                <title>Resume - Oba</title>
-                <meta name="description" content="Obatola Seward-Evans Resume" />
-                <meta name="viewport" content="width=device-width, initial-scale=1" />
-                <link rel="manifest" href="/home.webmanifest" />
-                <link rel="icon" href="/favicon.ico" />
+                <link rel="preconnect" href="https://fonts.googleapis.com" />
+                <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
             </Head>
             <main>
                 <DynamicResumePage resume={RESUME} />

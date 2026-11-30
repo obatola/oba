@@ -1,3 +1,6 @@
+/* Loaded here (not globally) so the font only blocks rendering on the resume page */
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@100..900&display=swap');
+
 .resume-page-container {
   padding: 0 0 40pt 0;
 }

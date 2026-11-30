@@ -12,7 +12,7 @@ export function HeaderLogo({ className, ...props }: { className?: string } & Omi
     const Logo = useMemo(() => (isLightTheme ? ObaLogoDark : ObaLogo), [isLightTheme]);
 
     return (
-        <Link href="/" style={{
+        <Link href="/" aria-label="Oba Seward-Evans, home" style={{
             display: "inline-block",
             lineHeight: 0,
             padding: 0,

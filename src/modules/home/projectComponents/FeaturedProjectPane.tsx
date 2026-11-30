@@ -80,7 +80,8 @@ const FeaturedProject = ({ project, index }: IFeaturedProjectProps) => {
             >
                 <Image
                     src={getProjectImageByKey(projectImageKey)}
-                    alt="oba seward-evans"
+                    alt={`Screenshot of ${name}`}
+                    sizes="(max-width: 768px) 100vw, 725px"
                     className={styles.projectImage}
                 />
             </div>
@@ -93,7 +94,7 @@ interface IProjectLinksProps {
 }
 
 export const ProjectLinks = ({
-    project: { githubURL, url: externalLink, downloadURL },
+    project: { name, githubURL, url: externalLink, downloadURL },
 }: IProjectLinksProps) => (
     <span className={styles.projectLinkContainer}>
         {githubURL && (
@@ -101,7 +102,7 @@ export const ProjectLinks = ({
                 href={githubURL}
                 target="_blank"
                 rel="noreferrer"
-                aria-label="Github"
+                aria-label={`${name} on GitHub`}
             >
                 <FaGithub size={ICON_SIZE.small} />
             </a>
@@ -111,7 +112,7 @@ export const ProjectLinks = ({
                 href={externalLink}
                 target="_blank"
                 rel="noreferrer"
-                aria-label="Go to project"
+                aria-label={`Open ${name}`}
             >
                 <FaExternalLinkAlt size={ICON_SIZE.small} />
             </a>
@@ -121,7 +122,7 @@ export const ProjectLinks = ({
                 href={downloadURL}
                 target="_blank"
                 rel="noreferrer"
-                aria-label="Download"
+                aria-label={`Download ${name}`}
             >
                 <FaDownload size={ICON_SIZE.small} />
             </a>

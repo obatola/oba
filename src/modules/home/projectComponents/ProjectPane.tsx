@@ -37,7 +37,7 @@ const Project = ({ project }: IProjectProps) => {
                     {date}
                 </h3>
                 <Spacer bottom={SPACER_SIZE.medium} />
-                <div>{content}</div>
+                <div className={styles.projectContent}>{content}</div>
                 <Spacer bottom={SPACER_SIZE.medium} />
                 <TechnologiesPanel technologies={tech} simple />
                 <Spacer bottom={SPACER_SIZE.medium} />
