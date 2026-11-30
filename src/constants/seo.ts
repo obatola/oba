@@ -5,7 +5,8 @@ export const FULL_NAME = "Obatola Seward-Evans";
 export const DISPLAY_NAME = "Oba Seward-Evans";
 export const JOB_TITLE = "Frontend Engineer";
 
-export const SHARE_IMAGE = `${SITE_URL}/images/personal_website.png`;
+// 1200x630 (1.91:1), the size LinkedIn, Slack, iMessage and X expect for link previews
+export const SHARE_IMAGE = `${SITE_URL}/images/share_image.png`;
 
 export const PROFILE_LINKS = [
 	"https://www.linkedin.com/in/obatola",

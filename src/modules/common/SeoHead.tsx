@@ -27,6 +27,9 @@ export const SeoHead = ({ title, description, path, includePersonSchema }: ISeoH
 			<meta property="og:description" content={description} />
 			<meta property="og:url" content={url} />
 			<meta property="og:image" content={SHARE_IMAGE} />
+			<meta property="og:image:width" content="1200" />
+			<meta property="og:image:height" content="630" />
+			<meta property="og:image:alt" content="Oba Seward-Evans: I build thoughtful interfaces for complex products" />
 			<meta property="profile:first_name" content="Obatola" />
 			<meta property="profile:last_name" content="Seward-Evans" />
 			<meta name="twitter:card" content="summary_large_image" />
