@@ -81,7 +81,7 @@ const FeaturedProject = ({ project, index }: IFeaturedProjectProps) => {
                 <Image
                     src={getProjectImageByKey(projectImageKey)}
                     alt={`Screenshot of ${name}`}
-                    sizes="(max-width: 768px) 100vw, 640px"
+                    sizes="(max-width: 768px) 100vw, 725px"
                     className={styles.projectImage}
                 />
             </div>
