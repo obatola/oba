@@ -21,10 +21,29 @@ const intro = {
 
 const professionalExperience: IExperience[] = [
 	{
+		companyName: "Hypha",
+		companyURL: "https://www.hypha.co/",
+		position: "Member of Technical Staff",
+		startDate: "2026",
+		location: "New York, NY",
+		tech: ["ReactJS", "Typescript"],
+		content: (
+			<>
+				<p>
+					Hypha is an enterprise document intelligence platform that turns unstructured documents into structured, queryable data. I built the company’s design system and wrote the guidelines that let AI coding agents produce consistent UI with less review overhead.
+				</p>
+				<p>
+					I shipped a fast, keyboard-driven Email Ingestion and Triage experience, made large datasets easier to filter, sort, and act on, and rebuilt the app’s navigation and layout shell so every surface feels coherent and responsive.
+				</p>
+			</>
+		),
+	},
+	{
 		companyName: "Cinder",
 		companyURL: "https://www.cinder.co/",
 		position: "Software Engineer",
 		startDate: "2023",
+		endDate: "2026",
 		location: "Brooklyn, NY",
 		tech: ["ReactJS", "Typescript", "Javascript"],
 		content: (

@@ -12,3 +12,9 @@
 .projectContainer {
     padding: 20px;
 }
+
+/* Inline links in body copy need more than color to stand out (WCAG 1.4.1) */
+.projectContent a {
+    text-decoration: underline;
+    text-underline-offset: 2px;
+}
